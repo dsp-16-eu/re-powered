@@ -4,26 +4,44 @@
         120
     ],
     "rust-analyzer.linkedProjects": [
-        "embedded/rp2040/Cargo.toml"
+        "embedded/rp2040/Cargo.toml",
+        "protocol/Cargo.toml"
     ],
     "cSpell.words": [
+        "aefa",
+        "bidi",
+        "bunicode",
+        "clippy",
         "eabi",
         "EIAJ",
         "Epcos",
+        "idents",
         "JSPB",
         "libudev",
         "MICROWIRE",
         "Mindstorms",
+        "noncharacter",
+        "Nonspacing",
+        "overcaptures",
+        "pathbuf",
+        "peekable",
         "PETG",
+        "Phags",
         "Pico",
         "QSPI",
+        "repr",
+        "rescope",
         "RFID",
         "rustup",
+        "scrutinee",
+        "supertrait",
         "Tamiya",
         "Technik",
         "thumbv",
+        "Titlecase",
         "UART",
         "unstabilized",
+        "upcastable",
         "USART"
     ]
 }

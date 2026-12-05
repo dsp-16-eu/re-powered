@@ -1,0 +1,11 @@
+[package]
+name = "bunicode"
+version = "0.1.0"
+edition.workspace = true
+description = "A mapping of Unicode code points that permits ASCII text and binary data to coexist"
+
+[dependencies]
+icu_properties.workspace = true
+
+[lints]
+workspace = true
